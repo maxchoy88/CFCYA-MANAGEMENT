@@ -1,0 +1,6 @@
+{
+  "name": "CFC Youth Academy",
+  "description": "High-fidelity tracker for CFC Youth Academy student-athletes and coaches, featuring attendance logs, monthly fee trackers, and real-time AI coach evaluations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
